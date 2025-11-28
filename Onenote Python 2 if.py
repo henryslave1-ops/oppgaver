@@ -120,7 +120,7 @@ else:
     print("Ugyldig poengsum.")"""
 
 #oppg 5
-#variabel sum som er input som spør om summen i kroner
+"""#variabel sum som er input som spør om summen i kroner
 sum = int(input("Skriv inn summen i kr:"))
 #hvis sum er over 1000kr gi 10% rabatt
 if sum > 1000:
@@ -131,7 +131,7 @@ elif sum >= 500:
     print("Summen med 5% rabatt er:", sum * 0.95, "kr")
 else:
     #ellers ingen rabatt
-    print("Ingen rabatt. Summen er:", sum, "kr")
+    print("Ingen rabatt. Summen er:", sum, "kr")"""
 
 #oppg 6
 """#variabel som er input som spør om navn
